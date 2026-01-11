@@ -1,0 +1,147 @@
+[0m15:56:29.595478 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002085381C6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000208544A4410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020854AE3ED0>]}
+
+
+============================== 15:56:29.603691 | a2aedf10-8dec-44c2-9f86-61f9e834b137 ==============================
+[0m15:56:29.603691 [info ] [MainThread]: Running with dbt=1.10.11
+[0m15:56:29.604565 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'target_path': 'None', 'cache_selected_only': 'False', 'warn_error': 'None', 'empty': 'None', 'debug': 'False', 'static_parser': 'True', 'log_cache_events': 'False', 'profiles_dir': 'C:\\Users\\Hidzqi Al-baqir\\.dbt', 'log_format': 'default', 'quiet': 'False', 'use_colors': 'True', 'partial_parse': 'True', 'version_check': 'True', 'log_path': 'logs', 'introspect': 'True', 'invocation_command': 'dbt init', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'write_json': 'True', 'use_experimental_parser': 'False'}
+[0m15:56:42.996111 [debug] [MainThread]: Starter project path: C:\Users\Hidzqi Al-baqir\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m15:56:43.039304 [info ] [MainThread]: 
+Your new dbt project "exp_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:56:43.040049 [info ] [MainThread]: Setting up your profile.
+[0m15:56:43.042658 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No adapters available. Learn how to install an adapter by going to https://docs.getdbt.com/docs/connect-adapters#install-using-the-cli
+[0m15:56:43.043646 [debug] [MainThread]: Command `dbt init` failed at 15:56:43.043492 after 13.82 seconds
+[0m15:56:43.044069 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020855AFAB10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020855B66690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020855B48490>]}
+[0m15:56:43.044559 [debug] [MainThread]: Flushing usage events
+[0m15:56:44.301872 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:32:37.743524 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7090ff53ff80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7090ffe59070>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7091020c73b0>]}
+
+
+============================== 09:32:37.796639 | 5f5d344e-0823-4b7d-86ba-f797872c5351 ==============================
+[0m09:32:37.796639 [info ] [MainThread]: Running with dbt=1.8.1
+[0m09:32:37.797878 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/opt/airflow/dags/dbt_project', 'fail_fast': 'False', 'warn_error': 'None', 'log_path': 'logs', 'debug': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt debug', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m09:32:37.811441 [info ] [MainThread]: dbt version: 1.8.1
+[0m09:32:37.812615 [info ] [MainThread]: python version: 3.12.11
+[0m09:32:37.814052 [info ] [MainThread]: python path: /usr/python/bin/python3.12
+[0m09:32:37.815006 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m09:32:37.968237 [info ] [MainThread]: Using profiles dir at /opt/airflow/dags/dbt_project
+[0m09:32:37.969417 [info ] [MainThread]: Using profiles.yml file at /opt/airflow/dags/dbt_project/profiles.yml
+[0m09:32:37.970267 [info ] [MainThread]: Using dbt_project.yml file at /opt/airflow/dags/dbt_project/dbt_project.yml
+[0m09:32:37.971803 [info ] [MainThread]: adapter type: postgres
+[0m09:32:37.973594 [info ] [MainThread]: adapter version: 1.8.1
+[0m09:32:37.975776 [info ] [MainThread]: Configuration:
+[0m09:32:37.976711 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:32:37.977868 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:32:37.979033 [info ] [MainThread]: Required dependencies:
+[0m09:32:37.980519 [debug] [MainThread]: Executing "git --help"
+[0m09:32:38.043604 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:32:38.045985 [debug] [MainThread]: STDERR: "b''"
+[0m09:32:38.047789 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:32:38.051647 [info ] [MainThread]: Connection:
+[0m09:32:38.052721 [info ] [MainThread]:   host: host.docker.internal
+[0m09:32:38.053722 [info ] [MainThread]:   port: 5432
+[0m09:32:38.054832 [info ] [MainThread]:   user: postgres
+[0m09:32:38.056398 [info ] [MainThread]:   database: postgres
+[0m09:32:38.057306 [info ] [MainThread]:   schema: my_database
+[0m09:32:38.058224 [info ] [MainThread]:   connect_timeout: 10
+[0m09:32:38.059906 [info ] [MainThread]:   role: None
+[0m09:32:38.061182 [info ] [MainThread]:   search_path: None
+[0m09:32:38.062258 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:32:38.063154 [info ] [MainThread]:   sslmode: None
+[0m09:32:38.063907 [info ] [MainThread]:   sslcert: None
+[0m09:32:38.065242 [info ] [MainThread]:   sslkey: None
+[0m09:32:38.067414 [info ] [MainThread]:   sslrootcert: None
+[0m09:32:38.068877 [info ] [MainThread]:   application_name: dbt
+[0m09:32:38.069853 [info ] [MainThread]:   retries: 1
+[0m09:32:38.071869 [info ] [MainThread]: Registered adapter: postgres=1.8.1
+[0m09:32:38.225979 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:32:38.285362 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:32:38.286369 [debug] [MainThread]: On debug: select 1 as id
+[0m09:32:38.288573 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:32:38.431337 [debug] [MainThread]: SQL status: SELECT 1 in 0.143 seconds
+[0m09:32:38.434159 [debug] [MainThread]: On debug: Close
+[0m09:32:38.435837 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m09:32:38.436999 [info ] [MainThread]: [31m1 check failed:[0m
+[0m09:32:38.438085 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </opt/airflow/dags/dbt_project/dbt_project.yml> not found
+
+[0m09:32:38.441526 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.78498274, "process_user_time": 3.893998, "process_kernel_time": 0.601587, "process_mem_max_rss": "193484", "process_in_blocks": "20912", "process_out_blocks": "3992", "command_success": false}
+[0m09:32:38.444015 [debug] [MainThread]: Command `dbt debug` failed at 09:32:38.443590 after 0.79 seconds
+[0m09:32:38.445361 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:32:38.447288 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7091001737a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7090fff63ad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7090ff81da00>]}
+[0m09:32:38.448685 [debug] [MainThread]: Flushing usage events
+[0m10:12:27.522724 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x756e139ee5a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x756e141ee1b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x756e14384bf0>]}
+
+
+============================== 10:12:27.582625 | 52fb4603-9ee5-4daa-a467-8a32e27a4092 ==============================
+[0m10:12:27.582625 [info ] [MainThread]: Running with dbt=1.8.1
+[0m10:12:27.583566 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/opt/airflow/dags/dbt_project', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'warn_error': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m10:12:27.599343 [info ] [MainThread]: dbt version: 1.8.1
+[0m10:12:27.600497 [info ] [MainThread]: python version: 3.12.11
+[0m10:12:27.601552 [info ] [MainThread]: python path: /usr/python/bin/python3.12
+[0m10:12:27.602498 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m10:12:27.671496 [info ] [MainThread]: Using profiles dir at /opt/airflow/dags/dbt_project
+[0m10:12:27.672486 [info ] [MainThread]: Using profiles.yml file at /opt/airflow/dags/dbt_project/profiles.yml
+[0m10:12:27.673216 [info ] [MainThread]: Using dbt_project.yml file at /opt/airflow/dags/dbt_project/dbt_project.yml
+[0m10:12:27.674301 [info ] [MainThread]: adapter type: postgres
+[0m10:12:27.675037 [info ] [MainThread]: adapter version: 1.8.1
+[0m10:12:27.676467 [info ] [MainThread]: Configuration:
+[0m10:12:27.677516 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:12:27.678293 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m10:12:27.679017 [info ] [MainThread]: Required dependencies:
+[0m10:12:27.679675 [debug] [MainThread]: Executing "git --help"
+[0m10:12:27.710454 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:12:27.712003 [debug] [MainThread]: STDERR: "b''"
+[0m10:12:27.712814 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:12:27.713714 [info ] [MainThread]: Connection:
+[0m10:12:27.714837 [info ] [MainThread]:   host: host.docker.internal
+[0m10:12:27.715937 [info ] [MainThread]:   port: 5432
+[0m10:12:27.716805 [info ] [MainThread]:   user: postgres
+[0m10:12:27.718160 [info ] [MainThread]:   database: postgres
+[0m10:12:27.718916 [info ] [MainThread]:   schema: my_database
+[0m10:12:27.719717 [info ] [MainThread]:   connect_timeout: 10
+[0m10:12:27.720522 [info ] [MainThread]:   role: None
+[0m10:12:27.721352 [info ] [MainThread]:   search_path: None
+[0m10:12:27.722228 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:12:27.723131 [info ] [MainThread]:   sslmode: None
+[0m10:12:27.724151 [info ] [MainThread]:   sslcert: None
+[0m10:12:27.725014 [info ] [MainThread]:   sslkey: None
+[0m10:12:27.725902 [info ] [MainThread]:   sslrootcert: None
+[0m10:12:27.726859 [info ] [MainThread]:   application_name: dbt
+[0m10:12:27.727565 [info ] [MainThread]:   retries: 1
+[0m10:12:27.728422 [info ] [MainThread]: Registered adapter: postgres=1.8.1
+[0m10:12:27.812957 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:12:27.849060 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:12:27.850140 [debug] [MainThread]: On debug: select 1 as id
+[0m10:12:27.850934 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:12:27.931840 [debug] [MainThread]: SQL status: SELECT 1 in 0.081 seconds
+[0m10:12:27.933683 [debug] [MainThread]: On debug: Close
+[0m10:12:27.934565 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:12:27.935526 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:12:27.936427 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </opt/airflow/dags/dbt_project/dbt_project.yml> not found
+
+[0m10:12:27.938300 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.49726713, "process_user_time": 3.283437, "process_kernel_time": 0.393835, "process_mem_max_rss": "195252", "process_in_blocks": "104", "command_success": false, "process_out_blocks": "0"}
+[0m10:12:27.939461 [debug] [MainThread]: Command `dbt debug` failed at 10:12:27.939224 after 0.50 seconds
+[0m10:12:27.940482 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:12:27.941458 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x756e1385c9b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x756e13dc7cb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x756e1480deb0>]}
+[0m10:12:27.942355 [debug] [MainThread]: Flushing usage events

@@ -1,0 +1,21 @@
+exp_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: host.docker.internal
+      port: 5432
+      user: postgres
+      password: Madesu123-
+      dbname: postgres
+      schema: my_database
+      threads: 1
+    prod:
+      type: postgres
+      host: host.docker.internal
+      port: 5432
+      user: postgres
+      password: Madesu123-
+      dbname: postgres
+      schema: my_database
+      threads: 1
