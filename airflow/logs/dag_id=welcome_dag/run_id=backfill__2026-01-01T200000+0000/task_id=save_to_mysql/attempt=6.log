@@ -1,0 +1,6 @@
+{"timestamp":"2026-01-12T06:40:44.293631Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-01-12T06:40:44.296189Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/welcome_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-01-12T06:40:44.893450Z","level":"info","event":"Running statement: \n        INSERT INTO circle_data (radius, area, circumference, execution_date, created_at)\n        VALUES (%s, %s, %s, %s, NOW())\n        , parameters: (1, 3.14, 6.28, '2026-01-01')","logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":810}
+{"timestamp":"2026-01-12T06:40:44.895778Z","level":"info","event":"Rows affected: 1","logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":822}
+{"timestamp":"2026-01-12T06:40:44.900719Z","level":"info","event":"Data berhasil disimpan di MySQL.","logger":"task.stdout"}
+{"timestamp":"2026-01-12T06:40:44.900673Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":218}

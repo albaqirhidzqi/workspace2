@@ -2,14 +2,19 @@ from __future__ import annotations
 import pendulum
 from datetime import datetime
 from airflow import DAG
-from airflow.operators.python import PythonOperator
-from airflow.operators.bash import BashOperator
+
+# ✅ gunakan provider standard
+from airflow.providers.standard.operators.python import PythonOperator
+from airflow.providers.standard.operators.bash import BashOperator
+
+# ✅ Airbyte tetap sama
 from airflow.providers.airbyte.operators.airbyte import AirbyteTriggerSyncOperator
+
+# ✅ MySQL hook tetap sama
 from airflow.providers.mysql.hooks.mysql import MySqlHook
-from airflow.operators.email import EmailOperator
-# Impor days_ago dan yesterday Dihapus
-# from airflow.utils.dates import days_ago 
-# from pendulum import yesterday 
+
+# ✅ EmailOperator pindah ke provider smtp
+from airflow.providers.smtp.operators.smtp import EmailOperator
 
 # --- PENGATURAN AWAL ---
 START_DATE_DEFAULT = pendulum.now('Asia/Jakarta').subtract(days=1)
@@ -132,17 +137,19 @@ with DAG(
 
     dbt_debug = BashOperator(
         task_id="dbt_debug",
-        bash_command="cd /opt/airflow/dags/dbt_project/exp_dbt && dbt debug",
+        bash_command="dbt debug --project-dir /opt/airflow/dags/dbt_project/exp_dbt --profiles-dir /opt/airflow/dags/dbt_project/exp_dbt",
     )
 
     dbt_run = BashOperator(
-        task_id="dbt_run_models",
-        bash_command="cd /opt/airflow/dags/dbt_project/exp_dbt && dbt run --vars 'execution_date: \"{{ ds }}\"'",
+    task_id="dbt_run_models",
+    bash_command="dbt run --project-dir /opt/airflow/dags/dbt_project/exp_dbt \
+    --profiles-dir /opt/airflow/dags/dbt_project/exp_dbt \
+    --vars '{\"logical_date\": \"{{ ds }}\"}'",
     )
 
     dbt_test = BashOperator(
         task_id="dbt_test_models",
-        bash_command="cd /opt/airflow/dags/dbt_project/exp_dbt && dbt test",
+        bash_command="dbt test --project-dir /opt/airflow/dags/dbt_project/exp_dbt --profiles-dir /opt/airflow/dags/dbt_project/exp_dbt",
     )
 
 

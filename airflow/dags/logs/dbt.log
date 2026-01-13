@@ -1,0 +1,30 @@
+[0m12:22:53.696059 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FB07D4C6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FB089B4410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FB0901FED0>]}
+
+
+============================== 12:22:53.705390 | 3a8869d6-f08c-4eb9-a209-6683aa6dc8bb ==============================
+[0m12:22:53.705390 [info ] [MainThread]: Running with dbt=1.10.11
+[0m12:22:53.709783 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Hidzqi Al-baqir\\.dbt', 'debug': 'False', 'static_parser': 'True', 'log_cache_events': 'False', 'empty': 'False', 'log_format': 'default', 'quiet': 'False', 'use_colors': 'True', 'partial_parse': 'True', 'version_check': 'True', 'log_path': 'logs', 'introspect': 'True', 'no_print': 'None', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt compile -s circle_stg', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'write_json': 'True', 'target_path': 'None'}
+[0m12:22:53.712378 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Hidzqi Al-baqir\Documents\Belajar_Coding\workspace2\airflow\dags\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m12:22:53.716098 [debug] [MainThread]: Command `dbt compile` failed at 12:22:53.715438 after 0.62 seconds
+[0m12:22:53.717729 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FB0A034FC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FB08F1E330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FB08E7F680>]}
+[0m12:22:53.719176 [debug] [MainThread]: Flushing usage events
+[0m12:22:55.017252 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:30:28.448897 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000222CEE8C6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000222CFB04410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000222D016FED0>]}
+
+
+============================== 12:30:28.458523 | bd0fb870-a5d3-42b5-b9b7-a8645e05158e ==============================
+[0m12:30:28.458523 [info ] [MainThread]: Running with dbt=1.10.11
+[0m12:30:28.459850 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'write_json': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'empty': 'False', 'debug': 'False', 'static_parser': 'True', 'log_cache_events': 'False', 'profiles_dir': 'C:\\Users\\Hidzqi Al-baqir\\.dbt', 'log_format': 'default', 'quiet': 'False', 'use_colors': 'True', 'partial_parse': 'True', 'version_check': 'True', 'log_path': 'logs', 'introspect': 'True', 'no_print': 'None', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt compile -s circle_stg', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'target_path': 'None', 'use_experimental_parser': 'False'}
+[0m12:30:28.460858 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Hidzqi Al-baqir\Documents\Belajar_Coding\workspace2\airflow\dags\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m12:30:28.463295 [debug] [MainThread]: Command `dbt compile` failed at 12:30:28.462925 after 0.59 seconds
+[0m12:30:28.464294 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000222D1184FC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000222D006E330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000222CFFCB680>]}
+[0m12:30:28.465125 [debug] [MainThread]: Flushing usage events
+[0m12:30:30.084949 [debug] [MainThread]: An error was encountered while trying to flush usage events

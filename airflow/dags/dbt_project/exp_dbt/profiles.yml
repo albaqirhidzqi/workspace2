@@ -3,19 +3,20 @@ exp_dbt:
   outputs:
     dev:
       type: postgres
-      host: host.docker.internal
+      host: host.docker.internal   # akses Postgres di host dari container
       port: 5432
       user: postgres
-      password: Madesu123-
+      password: "Madesu123-"
       dbname: postgres
       schema: my_database
       threads: 1
+
     prod:
       type: postgres
       host: host.docker.internal
       port: 5432
       user: postgres
-      password: Madesu123-
+      password: "Madesu123-"
       dbname: postgres
       schema: my_database
       threads: 1

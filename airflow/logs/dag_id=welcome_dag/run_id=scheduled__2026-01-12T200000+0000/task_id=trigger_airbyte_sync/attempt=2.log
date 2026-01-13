@@ -1,0 +1,6 @@
+{"timestamp":"2026-01-13T00:40:10.736127Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-01-13T00:40:10.739788Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/welcome_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-01-13T00:40:16.766172Z","level":"info","event":"Job 129 was submitted to Airbyte Server","logger":"airflow.task.operators.airflow.providers.airbyte.operators.airbyte.AirbyteTriggerSyncOperator","filename":"airbyte.py","lineno":74}
+{"timestamp":"2026-01-13T00:40:16.766594Z","level":"info","event":"Waiting for job 129 to complete","logger":"airflow.task.operators.airflow.providers.airbyte.operators.airbyte.AirbyteTriggerSyncOperator","filename":"airbyte.py","lineno":76}
+{"timestamp":"2026-01-13T00:43:14.380730Z","level":"error","event":"Server indicated the task shouldn't be running anymore. Terminating process","detail":{"detail":{"reason":"not_found","message":"Task Instance not found"}},"logger":"task"}
+{"timestamp":"2026-01-13T00:43:19.403962Z","level":"error","event":"Task killed!","logger":"task"}
